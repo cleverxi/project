@@ -1,0 +1,12 @@
+build/
+.vs/
+out/
+*.exe
+*.pdb
+*.ilk
+*.obj
+*.log
+*.tlog
+*.cache
+*.user
+
